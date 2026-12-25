@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or evaluation code, please cite the accompanying article."
+type: software
+title: "Active-Sector Restoration and Cross-Scanner Generalization in Ocular Ultrasonography"
+authors:
+  - family-names: Tearo
+    given-names: "Khalid W."
+    affiliation: "King Saud University, Riyadh, Saudi Arabia"
+  - family-names: Alhaj
+    given-names: Zaied
+    affiliation: "King Saud University, Riyadh, Saudi Arabia"
+  - family-names: Alrajeh
+    given-names: Nabil
+    affiliation: "King Saud University, Riyadh, Saudi Arabia"
+  - family-names: Abanomy
+    given-names: Ahmad
+    affiliation: "King Saud University, Riyadh, Saudi Arabia"
+license: MIT
+repository-code: "https://github.com/zaiedhussein/ocular-us-geometry-transfer"
+version: "1.0.0"
+date-released: "2026-12-25"
+keywords:
+  - ocular ultrasonography
+  - retinal detachment
+  - point-of-care ultrasound
+  - domain generalization
+  - probability calibration

@@ -1,0 +1,286 @@
+{
+  "device": "NVIDIA L4",
+  "device_type": "cuda",
+  "amp_dtype": "torch.bfloat16",
+  "cpu_preprocessing_ms": {
+    "n_images": 50,
+    "imread_rgb": {
+      "mean_ms": 13.57,
+      "sd_ms": 3.37,
+      "p50_ms": 13.02,
+      "p95_ms": 15.48
+    },
+    "de_render_console_overlays": {
+      "mean_ms": 260.78,
+      "sd_ms": 8.24,
+      "p50_ms": 259.27,
+      "p95_ms": 269.26
+    },
+    "detect_sector_cone": {
+      "mean_ms": 13.65,
+      "sd_ms": 1.0,
+      "p50_ms": 13.51,
+      "p95_ms": 13.86
+    },
+    "canonicalize_crop_resize_512": {
+      "mean_ms": 11.52,
+      "sd_ms": 1.19,
+      "p50_ms": 11.46,
+      "p95_ms": 12.0
+    },
+    "polar_unwrap_extra_over_mfan": {
+      "mean_ms": 18.03,
+      "sd_ms": 6.5,
+      "p50_ms": 18.69,
+      "p95_ms": 28.8
+    },
+    "prepare_polar_acoustic_inputs_end_to_end": {
+      "mean_ms": 303.65,
+      "sd_ms": 5.93,
+      "p50_ms": 303.56,
+      "p95_ms": 313.53
+    },
+    "total_cpu_incl_imread_and_polar": {
+      "mean_ms": 317.22,
+      "sd_ms": 8.18,
+      "p50_ms": 317.08,
+      "p95_ms": 326.64
+    }
+  },
+  "models": {
+    "E1_M0_Clean": {
+      "trunk_multiplier": 1,
+      "single_model_params": 27823973,
+      "effective_inference_params": 27823973,
+      "trainable_params_per_model": 27823973,
+      "batch_1": {
+        "single_forward_mean_ms": 9.845,
+        "single_forward_sd_ms": 0.896,
+        "single_forward_p50_ms": 9.455,
+        "single_forward_p95_ms": 12.082,
+        "effective_mean_ms": 9.845,
+        "ms_per_image": 9.845,
+        "imgs_per_sec": 101.57,
+        "peak_vram_mb": 202.05
+      },
+      "batch_16": {
+        "single_forward_mean_ms": 72.75,
+        "single_forward_sd_ms": 0.714,
+        "single_forward_p50_ms": 72.558,
+        "single_forward_p95_ms": 74.067,
+        "effective_mean_ms": 72.75,
+        "ms_per_image": 4.547,
+        "imgs_per_sec": 219.93,
+        "peak_vram_mb": 954.92
+      }
+    },
+    "E2_M1_PCARP": {
+      "trunk_multiplier": 1,
+      "single_model_params": 29323349,
+      "effective_inference_params": 29323349,
+      "trainable_params_per_model": 29323349,
+      "batch_1": {
+        "single_forward_mean_ms": 16.777,
+        "single_forward_sd_ms": 0.437,
+        "single_forward_p50_ms": 16.602,
+        "single_forward_p95_ms": 17.595,
+        "effective_mean_ms": 16.777,
+        "ms_per_image": 16.777,
+        "imgs_per_sec": 59.61,
+        "peak_vram_mb": 280.81
+      },
+      "batch_16": {
+        "single_forward_mean_ms": 104.365,
+        "single_forward_sd_ms": 0.382,
+        "single_forward_p50_ms": 104.361,
+        "single_forward_p95_ms": 105.1,
+        "effective_mean_ms": 104.365,
+        "ms_per_image": 6.523,
+        "imgs_per_sec": 153.31,
+        "peak_vram_mb": 1737.23
+      }
+    },
+    "E3_M2_AZQ": {
+      "trunk_multiplier": 1,
+      "single_model_params": 29585661,
+      "effective_inference_params": 29585661,
+      "trainable_params_per_model": 29585661,
+      "batch_1": {
+        "single_forward_mean_ms": 21.706,
+        "single_forward_sd_ms": 1.805,
+        "single_forward_p50_ms": 21.03,
+        "single_forward_p95_ms": 26.742,
+        "effective_mean_ms": 21.706,
+        "ms_per_image": 21.706,
+        "imgs_per_sec": 46.07,
+        "peak_vram_mb": 281.81
+      },
+      "batch_16": {
+        "single_forward_mean_ms": 117.609,
+        "single_forward_sd_ms": 0.696,
+        "single_forward_p50_ms": 117.491,
+        "single_forward_p95_ms": 118.608,
+        "effective_mean_ms": 117.609,
+        "ms_per_image": 7.351,
+        "imgs_per_sec": 136.04,
+        "peak_vram_mb": 1738.23
+      }
+    },
+    "E4_M3a_SafeOOF_Only": {
+      "trunk_multiplier": 1,
+      "single_model_params": 29882207,
+      "effective_inference_params": 29882207,
+      "trainable_params_per_model": 29882207,
+      "batch_1": {
+        "single_forward_mean_ms": 23.304,
+        "single_forward_sd_ms": 1.956,
+        "single_forward_p50_ms": 22.701,
+        "single_forward_p95_ms": 26.488,
+        "effective_mean_ms": 23.304,
+        "ms_per_image": 23.304,
+        "imgs_per_sec": 42.91,
+        "peak_vram_mb": 282.95
+      },
+      "batch_16": {
+        "single_forward_mean_ms": 117.945,
+        "single_forward_sd_ms": 0.509,
+        "single_forward_p50_ms": 117.841,
+        "single_forward_p95_ms": 118.631,
+        "effective_mean_ms": 117.945,
+        "ms_per_image": 7.372,
+        "imgs_per_sec": 135.66,
+        "peak_vram_mb": 1739.37
+      }
+    },
+    "E5_M3b_AsyncEMA_Only": {
+      "trunk_multiplier": 1,
+      "single_model_params": 29585661,
+      "effective_inference_params": 29585661,
+      "trainable_params_per_model": 29585661,
+      "batch_1": {
+        "single_forward_mean_ms": 21.054,
+        "single_forward_sd_ms": 0.22,
+        "single_forward_p50_ms": 21.002,
+        "single_forward_p95_ms": 21.431,
+        "effective_mean_ms": 21.054,
+        "ms_per_image": 21.054,
+        "imgs_per_sec": 47.5,
+        "peak_vram_mb": 281.81
+      },
+      "batch_16": {
+        "single_forward_mean_ms": 118.207,
+        "single_forward_sd_ms": 0.503,
+        "single_forward_p50_ms": 118.284,
+        "single_forward_p95_ms": 118.826,
+        "effective_mean_ms": 118.207,
+        "ms_per_image": 7.388,
+        "imgs_per_sec": 135.36,
+        "peak_vram_mb": 1738.23
+      }
+    },
+    "E6_M4_Full": {
+      "trunk_multiplier": 1,
+      "single_model_params": 29882207,
+      "effective_inference_params": 29882207,
+      "trainable_params_per_model": 29882207,
+      "batch_1": {
+        "single_forward_mean_ms": 22.623,
+        "single_forward_sd_ms": 0.323,
+        "single_forward_p50_ms": 22.55,
+        "single_forward_p95_ms": 23.187,
+        "effective_mean_ms": 22.623,
+        "ms_per_image": 22.623,
+        "imgs_per_sec": 44.2,
+        "peak_vram_mb": 282.95
+      },
+      "batch_16": {
+        "single_forward_mean_ms": 118.627,
+        "single_forward_sd_ms": 0.572,
+        "single_forward_p50_ms": 118.644,
+        "single_forward_p95_ms": 119.526,
+        "effective_mean_ms": 118.627,
+        "ms_per_image": 7.414,
+        "imgs_per_sec": 134.88,
+        "peak_vram_mb": 1739.37
+      }
+    },
+    "E7_Spec5x_Tuned": {
+      "trunk_multiplier": 5,
+      "single_model_params": 29581017,
+      "effective_inference_params": 147905085,
+      "trainable_params_per_model": 29581017,
+      "batch_1": {
+        "single_forward_mean_ms": 21.245,
+        "single_forward_sd_ms": 1.592,
+        "single_forward_p50_ms": 20.708,
+        "single_forward_p95_ms": 26.312,
+        "effective_mean_ms": 106.225,
+        "ms_per_image": 106.225,
+        "imgs_per_sec": 9.41,
+        "peak_vram_mb": 281.79
+      },
+      "batch_16": {
+        "single_forward_mean_ms": 118.902,
+        "single_forward_sd_ms": 0.902,
+        "single_forward_p50_ms": 118.835,
+        "single_forward_p95_ms": 120.589,
+        "effective_mean_ms": 594.511,
+        "ms_per_image": 37.157,
+        "imgs_per_sec": 26.91,
+        "peak_vram_mb": 1738.22
+      }
+    },
+    "EffNetB0_1x_Clean": {
+      "trunk_multiplier": 1,
+      "single_model_params": 3597633,
+      "effective_inference_params": 3597633,
+      "trainable_params_per_model": 3597633,
+      "batch_1": {
+        "single_forward_mean_ms": 13.102,
+        "single_forward_sd_ms": 0.122,
+        "single_forward_p50_ms": 13.103,
+        "single_forward_p95_ms": 13.29,
+        "effective_mean_ms": 13.102,
+        "ms_per_image": 13.102,
+        "imgs_per_sec": 76.32,
+        "peak_vram_mb": 62.77
+      },
+      "batch_16": {
+        "single_forward_mean_ms": 36.021,
+        "single_forward_sd_ms": 0.363,
+        "single_forward_p50_ms": 35.873,
+        "single_forward_p95_ms": 36.758,
+        "effective_mean_ms": 36.021,
+        "ms_per_image": 2.251,
+        "imgs_per_sec": 444.18,
+        "peak_vram_mb": 650.24
+      }
+    },
+    "CNXT_Q2L_512": {
+      "trunk_multiplier": 1,
+      "single_model_params": 28265189,
+      "effective_inference_params": 28265189,
+      "trainable_params_per_model": 28265189,
+      "batch_1": {
+        "single_forward_mean_ms": 10.554,
+        "single_forward_sd_ms": 0.089,
+        "single_forward_p50_ms": 10.537,
+        "single_forward_p95_ms": 10.714,
+        "effective_mean_ms": 10.554,
+        "ms_per_image": 10.554,
+        "imgs_per_sec": 94.75,
+        "peak_vram_mb": 202.11
+      },
+      "batch_16": {
+        "single_forward_mean_ms": 75.439,
+        "single_forward_sd_ms": 1.804,
+        "single_forward_p50_ms": 75.15,
+        "single_forward_p95_ms": 78.745,
+        "effective_mean_ms": 75.439,
+        "ms_per_image": 4.715,
+        "imgs_per_sec": 212.09,
+        "peak_vram_mb": 955.48
+      }
+    }
+  }
+}

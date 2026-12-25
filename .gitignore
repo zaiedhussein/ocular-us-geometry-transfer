@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+*.pt
+*.pth
+*.npz
+*.npy
+data/
+datasets/
+checkpoints/
+outputs/
+artifacts/
+.env
+.DS_Store
+Thumbs.db

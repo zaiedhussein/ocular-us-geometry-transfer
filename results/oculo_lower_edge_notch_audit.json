@@ -1,0 +1,74 @@
+{
+  "n_scans": 1630,
+  "m_trans_native_triggers": 0,
+  "scans_with_notch_gt0_pct": 100.0,
+  "scans_with_notch_ge50_pct": 100.0,
+  "notch_px_median": 9415.0,
+  "notch_px_iqr": [
+    7481.2,
+    11657.0
+  ],
+  "translucent_shadow_px_median": 778.5,
+  "label_associations": {
+    "vitreous_dot_echo": {
+      "n_pos": 508,
+      "pos_median_px": 11332.0,
+      "neg_median_px": 8565.0,
+      "pearson_r": 0.3697,
+      "pearson_p": 5.82e-54,
+      "mw_p": 1.577e-45,
+      "auroc_raw": 0.7187,
+      "auroc_abs": 0.7187
+    },
+    "abnormal_contour": {
+      "n_pos": 92,
+      "pos_median_px": 9328.0,
+      "neg_median_px": 9460.5,
+      "pearson_r": -0.0028,
+      "pearson_p": 0.91,
+      "mw_p": 0.6883,
+      "auroc_raw": 0.5124,
+      "auroc_abs": 0.5124
+    },
+    "membranous_echo": {
+      "n_pos": 339,
+      "pos_median_px": 11444.0,
+      "neg_median_px": 8843.0,
+      "pearson_r": 0.3086,
+      "pearson_p": 2.629e-37,
+      "mw_p": 2.266e-33,
+      "auroc_raw": 0.7121,
+      "auroc_abs": 0.7121
+    },
+    "retinal_detachment": {
+      "n_pos": 186,
+      "pos_median_px": 10667.0,
+      "neg_median_px": 9241.0,
+      "pearson_r": 0.1564,
+      "pearson_p": 2.188e-10,
+      "mw_p": 2.354e-10,
+      "auroc_raw": 0.6425,
+      "auroc_abs": 0.6425
+    },
+    "mass_lesion": {
+      "n_pos": 115,
+      "pos_median_px": 9249.0,
+      "neg_median_px": 9478.0,
+      "pearson_r": -0.004,
+      "pearson_p": 0.8729,
+      "mw_p": 0.6754,
+      "auroc_raw": 0.5117,
+      "auroc_abs": 0.5117
+    },
+    "isolated_ME_without_RD": {
+      "n_pos": 155,
+      "pos_median_px": 11880.0,
+      "neg_median_px": 9106.0,
+      "pearson_r": 0.2592,
+      "pearson_p": 1.952e-26,
+      "mw_p": 5.307e-23,
+      "auroc_raw": 0.7408,
+      "auroc_abs": 0.7408
+    }
+  }
+}
