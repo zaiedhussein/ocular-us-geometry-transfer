@@ -60,12 +60,6 @@ pip install -r requirements.txt
 pytest tests/ -v
 ```
 
-### Fast CPU End-to-End Smoke Test (< 2 min)
-
-```bash
-python scripts/run_erdes_multigeometry.py --smoke --cleanup-mode-cache
-```
-
 ### Full Multi-Geometry Reproduction (NVIDIA L4 / A100 GPU)
 
 ```bash
