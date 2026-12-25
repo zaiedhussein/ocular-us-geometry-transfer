@@ -86,10 +86,6 @@ python scripts/compute_biostatistics.py \
   --mode multigeometry --eval-dir outputs/erdes_multigeometry --n-boot 5000
 ```
 
-### Pretrained Checkpoints
-
-Because the 39 half-precision (`fp16`) PyTorch checkpoints across the nine core ensembles total ~2.0 GB, weight archives are distributed separately via release assets / Zenodo rather than stored inside Git history. Place downloaded `*_fp16.pt` files in `checkpoints/` and run `scripts/run_erdes_multigeometry.py --ckpt-search-dirs checkpoints` for direct inference without retraining.
-
 ## License
 
 Released under the MIT License (see [LICENSE](LICENSE)).
